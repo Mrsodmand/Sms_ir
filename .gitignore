@@ -1,0 +1,83 @@
+<<<<<<< HEAD
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editors
+# ===============================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# ===============================
+# Composer / PHP
+# ===============================
+/vendor/
+composer.lock
+
+# ===============================
+# PHPUnit
+# ===============================
+.phpunit.cache
+.phpunit.result.cache
+coverage/
+.clover.xml
+
+# ===============================
+# Laravel (for local testing only)
+# ===============================
+.env
+.env.*
+storage/
+bootstrap/cache/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Temporary files
+# ===============================
+tmp/
+temp/
+=======
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+.phpunit.result.cache
+
+/public/build
+/storage/pail
+.env.backup
+.env.production
+.phpactor.json
+auth.json
+>>>>>>> 645ebb7ae115962cfea4e44f2a23c584f0ecb4b9
